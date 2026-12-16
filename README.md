@@ -11,7 +11,7 @@ Shader Graph of Water Shader:\
 Final Water Texture:\
 <img width="1024" height="1024" alt="Water Texture Final Fixed" src="https://github.com/user-attachments/assets/26387bbe-ff92-49b2-8ec4-1d525da73781" />\
 \
-This shader uses a sine function and an offset function to move in a weird kind of disorienting way that I think is quite fun.\
+This shader uses a sine function and an offset function to move in a weird kind of disorienting way that I think is quite fun. The only background that is present on this screen is a large waterfall so I felt I had to do everything I can to make it look interesting (after all it takes up at least 3 quarters of the screen)\
 \
 Shader 2: Hologram Shader\
 \
@@ -24,4 +24,4 @@ Texture used for bolt projectile (the object that has the hologram shader)\
 The bolt prefab in it's entirety\
 <img width="685" height="418" alt="Screenshot 2026-12-16 144124" src="https://github.com/user-attachments/assets/5f8eca50-26ba-4db1-b51a-1db5080a9507" />\
 \
-This shader was chosen because I thought the hologram shader would look good as a bolt of light\
+This shader was chosen because I thought the hologram shader would look good as a bolt of light. Since it's your primary method of attack it has to be bright and eye catching so you can easily see where your projectiles are going at a glance. I was hoping to maybe add emissive properties to the shader as well to sell that idea better but I ended up running out of time before I could implement it.\
