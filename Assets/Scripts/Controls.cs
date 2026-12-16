@@ -3,6 +3,7 @@ using UnityEngine;
 public class Controls : MonoBehaviour
 {
     public Rigidbody body;
+    public GameObject bolt;
     private bool isGrounded = false;
 
     // Update is called once per frame
@@ -26,6 +27,16 @@ public class Controls : MonoBehaviour
             body.AddForce(new Vector3(0, 10, 0), ForceMode.Impulse);
             isGrounded = false;
         }
+
+        if (Input.GetKeyDown(KeyCode.LeftShift))
+        {
+            ShootBolt();
+        }
+    }
+
+    public void ShootBolt()
+    {
+        Instantiate(bolt, gameObject.transform.position, gameObject.transform.rotation);
     }
 
     private void OnCollisionEnter(Collision collision)
